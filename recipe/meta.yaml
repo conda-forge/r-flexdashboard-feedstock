@@ -3,7 +3,7 @@
 
 package:
   name: r-flexdashboard
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cec958908bf39d1051e8d4f659ad631ca7d82b4bb2733e8a36279897af311068
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
